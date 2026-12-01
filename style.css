@@ -1,5 +1,28 @@
 html {
     height: 100%;
     width: 100%;
+    background: gray;
+    background-color: grey;
   }
   
+  body{
+    background: gray;
+    background-color: grey;
+  }
+
+  h3{
+    color:green;
+  }
+
+  .blue {
+    color: blue;
+
+  }
+
+  .red{
+    color: red;
+  }
+
+  h5:hover{
+    cursor: pointer;
+  }
